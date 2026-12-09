@@ -6,5 +6,5 @@ def predict (headline):
   q = cv.transform([headline])
   pred = model.predict(q)[0]
   return pred
- iface = gr.Interface(fn=predict, inputs="text", outputs="text")
+iface = gr.Interface(fn=predict, inputs="text", outputs="text")
 iface.launch(share=True)
